@@ -1,3 +1,4 @@
 *.pcap
 *.html
 __pycache__
+report*
